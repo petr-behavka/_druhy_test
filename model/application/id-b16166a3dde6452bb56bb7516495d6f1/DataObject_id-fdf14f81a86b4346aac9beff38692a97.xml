@@ -1,0 +1,5 @@
+<archimate:DataObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Čekací list"
+    id="id-fdf14f81a86b4346aac9beff38692a97"
+    documentation="Seznam/fronta pacientských požadavků na dřívější termín. Požadavek může nastat v případě, že:&#xD;&#xA;* pacient našel volný termín až za dlouho, pro jistotu si ho rezervoval, ale při rezervaci zaškrtnul, že by radši chtěl dřívější termín&#xD;&#xA;* pacient nenašel žádný volný termín, je pouze na čekacím listě&#xD;&#xA;Asi by se mi líbilo, kdyby obsluha (call centrum - recepční, externí lékař nebo interní uživatel - sestra/lékař) mohli v této frontě dávat priority, na které by pak proces obsazování uvolněných termínů reagoval&#xD;&#xA;&#xD;&#xA;"/>

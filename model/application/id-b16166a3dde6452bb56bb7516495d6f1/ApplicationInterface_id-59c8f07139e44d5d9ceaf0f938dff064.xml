@@ -1,0 +1,5 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="API tenanta"
+    id="id-59c8f07139e44d5d9ceaf0f938dff064"
+    documentation="* vyhlednání vhodného pracoviště (kalendáře)&#xD;&#xA;* vyhledání volního termínu&#xD;&#xA;* uložení objednávky (nová, změna, zrušení)"/>

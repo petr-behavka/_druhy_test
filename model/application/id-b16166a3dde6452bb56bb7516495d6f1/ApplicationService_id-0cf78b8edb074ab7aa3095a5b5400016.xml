@@ -1,0 +1,5 @@
+<archimate:ApplicationService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Práce s objednávkami pacientů (i hromadné)"
+    id="id-0cf78b8edb074ab7aa3095a5b5400016"
+    documentation="Základní požadavek na tuto službu - objednávka je ONLINE uložena do primárního NIS nebo AIS (samozřejmě validována - např. jestli mezi tím někdo již neobsadil termín jinak), teprve pak dostane "/>

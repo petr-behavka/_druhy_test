@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Nastavení vlastností pro objednávkový systém"
+    id="id-fd99cf7eb3f64837aa5ae7b9adff9612"
+    documentation="Nastavení kalendářů, činností a dalších potřebných entit (třeba i nastavení dotazníků spokojenosti) pro správnou funkci webového objednávání a prezentaci dat pacientům a dalším uživatelům.&#xD;&#xA;Mino jiné jsou zde požadavky na:&#xD;&#xA;* verzování těchto nastavení&#xD;&#xA;* podpora více jazyků"/>

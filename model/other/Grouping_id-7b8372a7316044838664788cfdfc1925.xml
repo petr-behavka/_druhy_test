@@ -1,0 +1,5 @@
+<archimate:Grouping
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Tenant zapojený do portálu pacienta"
+    id="id-7b8372a7316044838664788cfdfc1925"
+    documentation="1 tenant = 1 zapojená nemocnice (NIS) nebo 1 zapojený zákazník AIS&#xD;&#xA;V rámci tenanta jsou realizována data, služby a procesy spojené s objednáváním do napojené nemocnice (nebo ambulantního zařízení, polikliniky...)&#xD;&#xA;Tenant má přímé spojení na API NIS/AIS - NIS API&#xD;&#xA;* NIS API - tenant zjišťuje strukturu nemocnice (pracovišť, kalendářů...)&#xD;&#xA;* NIS může pomocí websocket (nebo jiné technologie) posílat i informace přímo do připojeného tenanta (spojení aktivuje tenant při startu tenanta). Potřebujeme to pro:&#xD;&#xA;** informace o uvolnění volného termínu (zrušení objednávky, ...)&#xD;&#xA;** změna základního nastavení kalendáře v NIS/AIS, které může mít vliv na objednávání&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;"/>

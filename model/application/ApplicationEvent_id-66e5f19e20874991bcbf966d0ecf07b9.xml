@@ -1,0 +1,5 @@
+<archimate:ApplicationEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Uvolněn blok v kalendáři"
+    id="id-66e5f19e20874991bcbf966d0ecf07b9"
+    documentation="Událost pro spuštění procesu &quot;Hlídací pes&quot; v aplikačních službách tenanta"/>

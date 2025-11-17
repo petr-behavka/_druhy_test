@@ -1,0 +1,5 @@
+<archimate:DataObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data pro vyhledání kalendářů a volných termínů"
+    id="id-5abe1462584940f8bf2ad73b5fb03bdc"
+    documentation="Toto si musíme ještě hodně dobře analyzovat. &#xD;&#xA;Existuje jen jedna pravda o objednávkách, blokacích (dovolené, nemoci, kongresy, sanitární dny ...) a pracovní době = NIS nebo AIS&#xD;&#xA;Dle dostupných informací je výkonnostně problematické, aby volné termíny online pro každý požadavek připravoval NIS&#xD;&#xA;Zkusme najít nějakou formu &quot;cache&quot;, která se periodicky obnoví na základě dat z NIS (1x za den - v noci, pokud by se vyskytly problémy - častěji), průběžně se synchronizuje s NIS (nové objednávky a změny z NIS + nové objednávky z Webového objednávání. Tato &quot;cache&quot; je optimalizovaná pro podávání volných termínů vyhledávači.&#xD;&#xA; "/>
